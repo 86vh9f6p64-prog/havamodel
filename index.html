@@ -1,1 +1,131 @@
-havamodel.com.
+<!DOCTYPE html>
+
+<html lang="tr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>HavaModel | Meteoroloji Merkezi</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;background:#081426;color:#eef5ff;font-family:Arial,sans-serif}
+
+header{padding:22px;background:#10233d;border-bottom:1px solid #294563}
+
+.logo{font-size:27px;font-weight:bold;color:#55d6e8}
+
+main{max-width:950px;margin:auto;padding:25px 18px}
+
+h1{font-size:36px;margin-top:35px}
+
+p{color:#a9bed5;line-height:1.6}
+
+.tag{color:#55d6e8;font-size:13px}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+.card{background:#142b49;border:1px solid #294563;border-radius:16px;padding:20px;margin-top:20px}
+
+.map{height:170px;background:#0a1b30;border:1px dashed #52718f;border-radius:12px;display:grid;place-items:center;text-align:center;color:#a9bed5;padding:12px}
+
+button,select{padding:12px;border-radius:9px;background:#173d60;color:white;border:1px solid #426487;margin:5px}
+
+footer{padding:25px;color:#91a8c0;text-align:center}
+
+@media(max-width:600px){.grid{grid-template-columns:1fr}h1{font-size:30px}}
+
+</style>
+
+</head>
+
+<body>
+
+<header><div class="logo">🌦️ HavaModel</div>
+
+<p>Profesyonel Meteoroloji ve Model Takip Merkezi</p></header>
+
+<main>
+
+<span class="tag">HAVA TAHMİN MODELLERİ</span>
+
+<h1>Hava durumunu modellerle keşfet!</h1>
+
+<p>GFS ve ECMWF tahminlerini tek platformda takip et. Türkiye ve dünya genelindeki hava sistemlerini incele.</p>
+
+<div class="card">
+
+<h2>📍 Bölge seçimi</h2>
+
+<select id="city">
+
+<option>İstanbul</option><option>Ankara</option>
+
+<option>İzmir</option><option>Malatya</option>
+
+<option>Türkiye geneli</option>
+
+</select>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🌎 GFS</h2>
+
+<p>Global Forecast System</p>
+
+<div class="map">GFS HARİTA ALANI<br>Model haritası eklenecek</div>
+
+</div>
+
+<div class="card">
+
+<h2>🌍 ECMWF</h2>
+
+<p>Avrupa Orta Vadeli Hava Tahmin Merkezi</p>
+
+<div class="map">ECMWF HARİTA ALANI<br>Model haritası eklenecek</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>📊 Model karşılaştırması</h2>
+
+<p id="selected">Seçilen bölge: İstanbul</p>
+
+<p>GFS: Veri bekleniyor</p>
+
+<p>ECMWF: Veri bekleniyor</p>
+
+<button onclick="document.getElementById('selected').innerText='Seçilen bölge: '+document.getElementById('city').value">Bölgeyi güncelle</button>
+
+</div>
+
+<div class="card">
+
+<h2>ℹ️ HavaModel hakkında</h2>
+
+<p>HavaModel, hava tahmin modellerini incelemek ve karşılaştırmak amacıyla geliştirilen bağımsız bir meteoroloji platformudur.</p>
+
+<p>Bu ilk sürüm bir tasarım demosudur. Henüz canlı tahmin verisi sunmaz.</p>
+
+</div>
+
+</main>
+
+<footer>© 2026 HavaModel · Meteoroloji Merkezi</footer>
+
+</body>
+
+</html>
